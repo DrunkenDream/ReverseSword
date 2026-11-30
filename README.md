@@ -26,10 +26,13 @@ MCP 功能：内置 MCP 服务器（Streamable HTTP + SSE，只绑 127.0.0.1）�
 
 
 # UI图如下：
-# 进程列表  窗口|线程|模块信息展示 进程内存  内核内存  PDB解析  虚拟化级注入  加载驱动
-<img width="1560" height="1348" alt="image" src="https://github.com/user-attachments/assets/5b79f259-3475-4cf6-927e-d3595cfadb6f" />
-<img width="1567" height="1346" alt="image" src="https://github.com/user-attachments/assets/cbd6e587-ceab-410c-aca7-ae45e45edd30" />
-<img width="1566" height="1351" alt="image" src="https://github.com/user-attachments/assets/c513447a-cb4f-441e-a945-29002b195565" />
-<img width="1564" height="1351" alt="image" src="https://github.com/user-attachments/assets/996a6d90-ed02-4056-9b6e-6ea6e2425e44" />
-<img width="1562" height="1349" alt="image" src="https://github.com/user-attachments/assets/8310ccb0-3dfb-49d4-b831-0fe176abd7b5" />
+# 进程列表  窗口|线程|模块信息展示 进程内存  内核内存  PDB解析  虚拟化级注入  MCP功能 全动态调试功能实现  反编译C伪代码  加载驱动
+<img width="1558" height="1340" alt="image" src="https://github.com/user-attachments/assets/c3c4e4aa-ed82-4497-8354-c312d1d6a0bf" />
+<img width="1529" height="1187" alt="image" src="https://github.com/user-attachments/assets/9164ef12-0011-48d2-acf0-1a24d813890d" />
+<img width="1561" height="1349" alt="image" src="https://github.com/user-attachments/assets/e571db1d-834f-4dbc-8c32-4654a01313dd" />
+<img width="1551" height="1353" alt="image" src="https://github.com/user-attachments/assets/b0442f77-a627-429b-811f-f74386adc1bf" />
+<img width="1569" height="1425" alt="image" src="https://github.com/user-attachments/assets/5ca47cce-cfa4-4d89-9cb4-06ac63ee126a" />
+<img width="1565" height="1350" alt="image" src="https://github.com/user-attachments/assets/4ccf0ada-76be-4cde-84ff-851fe3d5c74e" />
+<img width="1558" height="1352" alt="image" src="https://github.com/user-attachments/assets/34a5207f-0918-4b27-b6b0-1812a7f35ead" />
+
 
