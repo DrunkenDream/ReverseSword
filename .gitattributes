@@ -1,1 +1,2 @@
 RS-ReverseSword1.1.rar filter=lfs diff=lfs merge=lfs -text
+RS-ReverseSword1.1.zip filter=lfs diff=lfs merge=lfs -text
