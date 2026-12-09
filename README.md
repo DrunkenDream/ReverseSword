@@ -31,6 +31,7 @@ MCP 功能：内置 MCP 服务器（Streamable HTTP + SSE，只绑 127.0.0.1）�
 
 # UI图如下：
 # 进程列表  窗口|线程|模块信息展示 进程内存  内核内存  PDB解析  虚拟化级注入  MCP功能 全动态调试功能实现  反编译C伪代码  加载驱动
+<img width="1557" height="1341" alt="image" src="https://github.com/user-attachments/assets/809dc6a2-f57a-44e6-9302-a9888e52bab9" />
 <img width="1558" height="1340" alt="image" src="https://github.com/user-attachments/assets/c3c4e4aa-ed82-4497-8354-c312d1d6a0bf" />
 <img width="1529" height="1187" alt="image" src="https://github.com/user-attachments/assets/9164ef12-0011-48d2-acf0-1a24d813890d" />
 <img width="1561" height="1349" alt="image" src="https://github.com/user-attachments/assets/e571db1d-834f-4dbc-8c32-4654a01313dd" />
