@@ -1,2 +1,2 @@
-# Release archives are tracked by Git LFS
+# Release archives are tracked by Git LFS (RS v1.7)
 *.zip filter=lfs diff=lfs merge=lfs -text
